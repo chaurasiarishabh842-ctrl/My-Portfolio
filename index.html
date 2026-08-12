@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+      
+<header>
+    <h1 class="Logo">Rishabh's Portfolio</h1>
+    
+
+    <nav>
+       
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact Me</a>
+        <a href="https://github.com/chaurasiarishabh842-ctrl">GitHub</a>
+         
+        </nav>
+    </header>
+    <section id="home">
+        <img src="portfolio.jpeg"alt="Profile Picture" >
+       <div class="settings">⚙️
+    <div class="menu">
+        <button onclick="toggleDarkMode()">Dark Mode</button>
+    </div>
+</div>
+         
+    <h1>Coding isn't about code, it's about being creative</h1>
+
+<h2>--Aspiring Software Developer--</h2>
+
+<a href="#contact">
+       <button>Contact Me</button>
+</a>
+<a href="resume.pdf" download>
+    <button>Download Resume</button>
+</a>
+      </section >
+      <section id="about">
+        <h2>About me</h2>
+        <p>
+I am a Computer Science Engineering student with a strong interest in programming and software development.
+I am currently learning Java, Web Development, and Data Structures & Algorithms.
+I enjoy solving coding problems and building practical projects to improve my technical skills.
+I am continuously exploring new technologies and enhancing my problem-solving abilities.
+My objective is to grow as a Software Developer and build impactful solutions.
+</p>
+
+      </section>
+      <!-- <section id="skills">
+        <h2>Skills</h2>
+      <div class="skill">Java</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+      </section> -->
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill" onclick="showSkill('java')">Java</div>
+    <div id="java" class="details">
+        <ul>
+            <li>Core Java</li>
+            <li>Functions & Methods</li>
+            <li>Object Oriented Programming</li>
+            <li>Exception Handling</li>
+            <li>Collections Framework</li>
+        </ul>
+    </div>
+
+    <div class="skill" onclick="showSkill('html')">HTML</div>
+    <div id="html" class="details">
+        <ul>
+            <li>Semantic Elements</li>
+            <li>Forms & Validation</li>
+            <li>Tables & Lists</li>
+            <li>Media Integration</li>
+            <li>HTML5 Features</li>
+        </ul>
+    </div>
+
+    <div class="skill" onclick="showSkill('css')">CSS</div>
+    <div id="css" class="details">
+        <ul>
+            <li>Flexbox Layout</li>
+            <li>CSS Grid System</li>
+            <li>Responsive Design</li>
+            <li>Animations & Transitions</li>
+            <li>Media Queries</li>
+        </ul>
+    </div>
+
+    <div class="skill" onclick="showSkill('javascript')">JavaScript</div>
+    <div id="javascript" class="details">
+        <ul>
+            <li>DOM Manipulation</li>
+            <li>Event Handling</li>
+            <li>ES6 Features</li>
+            <li>Asynchronous Programming</li>
+            <li>API Integration</li>
+        </ul>
+    </div>
+</section>
+
+
+
+
+      <section id="contact"> 
+        <h2>Contact</h2>   
+     <p>Email:
+        <a href="mailto:chaurasiarishabh842@gmail.com">chaurasiarishabh842@gmail.com</a>
+     </p>
+     <p>Phone:
+        <a href="tel:+91-9792707281">+91-9792707281</a>
+     </p>
+     <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/rishabh-kumar-2b0a1b1b3/">Rishabh Chaurasia</a>
+     </p>
+    
+    
+    </section>
+      <footer>
+        <p> &copy; 2026 Rishabh Portfolio | All Rights Reserved</p>
+      </footer>
+      <script src="script.js"></script>   
+    </body>
+</html>
